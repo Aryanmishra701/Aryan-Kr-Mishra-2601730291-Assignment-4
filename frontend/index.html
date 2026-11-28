@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="PromptQuizzer - interactive quiz and assessment platform">
+  <title>PromptQuizzer | Learn. Practice. Improve.</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" onclick="showDashboard();return false"><span class="brand-mark">P</span> PromptQuizzer</a>
+      <nav id="nav" class="nav"></nav>
+    </header>
+    <main id="app" class="container">
+      <section class="hero">
+        <div><span class="eyebrow">SMARTER PRACTICE STARTS HERE</span><h1>Learn. Practice.<br><span class="gradient-text">Improve.</span></h1>
+        <p>Take focused quizzes, understand your strengths, and build confidence one question at a time.</p>
+        <div class="hero-actions"><button class="btn primary" onclick="showAuth('register')">Create free account</button><button class="btn secondary" onclick="showAuth('login')">Sign in</button></div></div>
+        <div class="hero-card"><div class="hero-card-top"><span>YOUR LEARNING SPACE</span><span class="live-dot">● LIVE</span></div><div class="hero-score">85<span>%</span></div><p>Practice makes progress</p><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="hero-card-foot"><span>Knowledge</span><strong>Growing every day ↗</strong></div></div>
+      </section>
+      <section class="feature-grid">
+        <article class="feature"><div class="feature-icon">◷</div><h3>Timed quizzes</h3><p>Challenge yourself with focused assessments and countdown timers.</p></article>
+        <article class="feature"><div class="feature-icon">▥</div><h3>Clear analytics</h3><p>Track your scores, accuracy, and progress across topics.</p></article>
+        <article class="feature"><div class="feature-icon">✦</div><h3>Smart guidance</h3><p>Get practical topic recommendations based on your quiz history.</p></article>
+      </section>
+    </main>
+    <footer>© 2026 PromptQuizzer · Built for better learning</footer>
+  </div>
+  <div id="toast" class="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body></html>
